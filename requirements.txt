@@ -1,0 +1,12 @@
+
+streamlit
+fastapi
+uvicorn
+supabase
+python-dotenv
+requests
+python-multipart
+pydantic
+
+
+# pip install -r requirements.txt
